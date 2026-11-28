@@ -31,6 +31,7 @@ I'm the IT Manager at **Generation Auto Group**, responsible for every part of t
 | Microsoft 365 & documentation | Office 365 administration · Afi.AI (Microsoft 365 backups) · Confluence |
 | Network, domains & phones | UniFi Site Manager · Cloudflare · GoDaddy · MxToolbox · GoTo (phone system) |
 | AI & automation | Claude Code · MCP connectors |
+| Languages & automation | PowerShell · Python · Microsoft Graph API · GitHub Actions · Pester (testing) |
 
 ### 🚀 Featured projects
 
