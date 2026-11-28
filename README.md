@@ -8,6 +8,8 @@ I'm the IT Manager at **Generation Auto Group**, responsible for every part of t
 
 📍 New York
 
+🚢 **Recently shipped (Nov 2026):** [Domain & Email Security Check](https://github.com/marketplace/actions/domain-email-security-check) on the GitHub Marketplace · [Atera Triage MCP v0.3.0](https://github.com/MikeRiveira/atera-triage-mcp/releases) with an SLA report · [IT Admin Tools for Microsoft 365 v0.2.0](https://github.com/MikeRiveira/it-admin-scripts/releases/tag/v0.2.0)
+
 ---
 
 ### 🔧 What I work on
